@@ -1,31 +1,20 @@
-# Добро пожаловать!
+# 👋 Hi, I'm Almaz.
 
-Меня зовут Алмаз, также известный как [Ga1maz](https://ga1maz.ru).
-Я — FullStack Developer.
+I'm a Full-Stack Developer.
 
-Если хотите написать мне личное сообщение, все мои контакты можно найти на [ga1maz.ru](https://ga1maz.ru).
-Я могу создать сайт и настосить сервер для вашего бизнеса.
-
-## 🚀 DevOps & Infrastructure
-
-[![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
-[![Nginx](https://img.shields.io/badge/Nginx-000000?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+Website: [ga1maz.ru](https://ga1maz.ru)
 
 ## ✨ Frontend Development
 
+[![Nuxt](https://img.shields.io/badge/Nuxt-000000?style=for-the-badge&logo=nuxt&logoColor=white)](https://nuxt.com/)
 [![Vue.js](https://img.shields.io/badge/Vue.js-000000?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
-[![Nuxt.js](https://img.shields.io/badge/Nuxt.js-000000?style=for-the-badge&logo=nuxtdotjs&logoColor=white)](https://nuxt.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![shadcn/vue](https://img.shields.io/badge/shadcn%2Fvue-000000?style=for-the-badge&logo=shadcnui&logoColor=white)](https://www.shadcn-vue.com/)
 
 ## ⚡ Backend Development
 
-[![Typescript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Prisma](https://img.shields.io/badge/Prisma-000000?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
+[![Nitro](https://img.shields.io/badge/Nitro-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMzIgMzIiPjxnIGZpbGw9Im5vbmUiPjxnIGNsaXAtcGF0aD0idXJsKCNTVkdrUkNDd2I3VikiPjxwYXRoIGZpbGw9InVybCgjU1ZHTkJBNE1jQnYpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yOC4xNzMgNS42MTZDMjIuNDM4LTEuMTA3IDEyLjM0LTEuOTA3IDUuNjE3IDMuODI4cy03LjUyNCAxNS44MzQtMS43ODkgMjIuNTU3czE1LjgzNCA3LjUyMyAyMi41NTcgMS43ODhzNy41MjMtMTUuODM0IDEuNzg4LTIyLjU1N20tNy45NyA4LjM5OGMuNjE2IDAgMS4wMS42NjguNyAxLjIwMmwtLjA4OS4xNTNsLTYuMDM4IDkuOTM1YS42Mi42MiAwIDAgMS0uNTI5LjI5N2gtLjU3NmEuNjA0LjYwNCAwIDAgMS0uNTg1LS43NTVsMS42MzgtNi4zMzVhLjguOCAwIDAgMC0uNzc0LTFoLTIuNTE3YS44LjggMCAwIDEtLjc3NC0xbDIuNDcyLTkuNTY1YS43NC43NCAwIDAgMSAuNzE2LS41NDRxLjA2MSAwIC4xMDcuMDAyaDIuNTM1YS44LjggMCAwIDEgLjc5My45MDhsLS4wMTYuMTE0bC0uOTY2IDUuNjUzYS44LjggMCAwIDAgLjc4OC45MzV6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR05CQTRNY0J2KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMjguMTczIDUuNjE2QzIyLjQzOC0xLjEwNyAxMi4zNC0xLjkwNyA1LjYxNyAzLjgyOHMtNy41MjQgMTUuODM0LTEuNzg5IDIyLjU1N3MxNS44MzQgNy41MjMgMjIuNTU3IDEuNzg4czcuNTIzLTE1LjgzNCAxLjc4OC0yMi41NTdtLTcuOTcgOC4zOThjLjYxNiAwIDEuMDEuNjY4LjcgMS4yMDJsLS4wODkuMTUzbC02LjAzOCA5LjkzNWEuNjIuNjIgMCAwIDEtLjUyOS4yOTdoLS41NzZhLjYwNC42MDQgMCAwIDEtLjU4NS0uNzU1bDEuNjM4LTYuMzM1YS44LjggMCAwIDAtLjc3NC0xaC0yLjUxN2EuOC44IDAgMCAxLS43NzQtMWwyLjQ3Mi05LjU2NWEuNzQuNzQgMCAwIDEgLjcxNi0uNTQ0cS4wNjEgMCAuMTA3LjAwMmgyLjUzNWEuOC44IDAgMCAxIC43OTMuOTA4bC0uMDE2LjExNGwtLjk2NiA1LjY1M2EuOC44IDAgMCAwIC43ODguOTM1eiIgY2xpcC1ydWxlPSJldmVub2RkIi8%2BPG1hc2sgaWQ9IlNWR3VUWHhqY1lBIiB3aWR0aD0iMzIiIGhlaWdodD0iMzMiIHg9IjAiIHk9IjAiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHN0eWxlPSJtYXNrLXR5cGU6YWxwaGEiPjxwYXRoIGZpbGw9InVybCgjU1ZHaTFkS2dkeU4pIiBkPSJNMTYgMzIuMDAxYzguODM3IDAgMTYtNy4xNjMgMTYtMTZzLTcuMTYzLTE2LTE2LTE2cy0xNiA3LjE2My0xNiAxNnM3LjE2MyAxNiAxNiAxNiIvPjwvbWFzaz48ZyBmaWx0ZXI9InVybCgjU1ZHOE1uVFhjTmIpIiBtYXNrPSJ1cmwoI1NWR3VUWHhqY1lBKSI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTS44OSAxMC43NDFhMTYgMTYgMCAxIDAgMzAuMzY1LjQzNGwtNC42NTIgMS40NzFhMTEuMTIgMTEuMTIgMCAxIDEtMjEuMTA2LS4zeiIvPjwvZz48L2c%2BPGRlZnM%2BPHJhZGlhbEdyYWRpZW50IGlkPSJTVkdOQkE0TWNCdiIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDMxLjIwMDYgMCAwIDMxOC4xNjggMy4yIDE2KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48c3RvcCBvZmZzZXQ9Ii40NzQiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48L3JhZGlhbEdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iU1ZHaTFkS2dkeU4iIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgzMS4yIDAgMCAzMTguMTYyIDMuMiAxNi4wMDEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI%2BPHN0b3Agc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPjxzdG9wIG9mZnNldD0iLjQ4NCIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPjwvcmFkaWFsR3JhZGllbnQ%2BPGNsaXBQYXRoIGlkPSJTVkdrUkNDd2I3ViI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTAgMGgzMnYzMkgweiIvPjwvY2xpcFBhdGg%2BPGZpbHRlciBpZD0iU1ZHOE1uVFhjTmIiIHdpZHRoPSI1MiIgaGVpZ2h0PSI0MS4yNiIgeD0iLTEwIiB5PSIuNzQxIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI%2BPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzdfODIxIiBzdGREZXZpYXRpb249IjUiLz48L2ZpbHRlcj48L2RlZnM%2BPC9nPjwvc3ZnPg%3D%3D)](https://nitro.build/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Prisma ORM](https://img.shields.io/badge/Prisma_ORM-000000?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-
